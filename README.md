@@ -1,16 +1,33 @@
-# React + Vite
+# Agenda de Contactos React
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Aplicación web que permite agregar, editar y eliminar contactos de manera sencilla. Implementa un **Reducer** para la gestión centralizada del estado, guarda los datos en el almacenamiento local del navegador y ofrece validaciones, carga de imagenes (avatar) y diseño responsivo.
 
-Currently, two official plugins are available:
+**Demo:** *(Próximamente en Netlify o Vercel)*
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## 🧩 Tecnologías
+- React 19.1.1  
+- Vite 7.1.7  
+- Bootstrap 5  
+- UUID  
+- LocalStorage API  
+- useReducer (gestion de estado)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## ⚙️ Funcionalidades
+- CRUD completo (Agregar, Editar, Eliminar contactos).  
+- Manejo de estado global con Reducer.  
+- Captura de nombre, número, sexo, cumpleaños e imagen.  
+- Cálculo automático de edad en la tabla.  
+- Persistencia local sin backend.  
+- Validaciones para evitar campos vacíos o inválidos.  
+- Formulario dinámico que alterna entre modo **Agregar** y **Editar**.  
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 💻 Instalación
+
+```bash
+yarn
