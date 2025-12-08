@@ -6,7 +6,7 @@ Aplicación web que permite agregar, editar y eliminar contactos de manera senci
 
 ---
 
-## 🧩 Tecnologías
+## Tecnologías
 - React 19.1.1  
 - Vite 7.1.7  
 - Bootstrap 5  
@@ -16,7 +16,7 @@ Aplicación web que permite agregar, editar y eliminar contactos de manera senci
 
 ---
 
-## ⚙️ Funcionalidades
+## Funcionalidades
 - CRUD completo (Agregar, Editar, Eliminar contactos).  
 - Manejo de estado global con Reducer.  
 - Captura de nombre, número, sexo, cumpleaños e imagen.  
